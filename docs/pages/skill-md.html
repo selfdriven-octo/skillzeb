@@ -1,0 +1,140 @@
+---
+layout: skillzeb
+title: SKILL.md compatibility
+description: "Tag any Agent Skill (SKILL.md) with the skillzeb skills it exercises, check it against the Agent Skills spec, or export skillzeb skills and templates as Agent Skills."
+permalink: /skill-md/
+nav: skillmd
+scripts:
+  - /assets/js/skillmd.js
+---
+
+<section class="page-hero">
+  <div class="wrap">
+    <h1>SKILL.md, with shared skills</h1>
+    <p class="lede">An Agent Skill tells an AI agent how to do something. skillzeb says what that something is, in the same words used for people. Put the two together and an agent's skills sit on the same scale as yours.</p>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="conv-title">
+  <div class="wrap split">
+    <div>
+      <h2 id="conv-title">One metadata key.</h2>
+      <p>The <a href="https://agentskills.io/specification">Agent Skills specification</a> lets a SKILL.md carry a <code>metadata</code> map of string keys to string values. skillzeb uses it, so everything else stays standard and agents that have never heard of skillzeb lose nothing.</p>
+      <dl class="defs">
+        <dt><code>skillzeb-szi</code></dt><dd>The SZIs of the skills this Agent Skill exercises, separated by commas. This is the whole convention.</dd>
+        <dt><code>skillzeb-set</code></dt><dd>Optional. The skill set version the SZIs come from — today <code>1.0.0</code>.</dd>
+        <dt>Exports</dt><dd>SKILL.md files made by skillzeb also carry <code>skillzeb-uri</code>, <code>-domain</code>, <code>-level</code> and <code>-capacity</code> for a single skill.</dd>
+      </dl>
+    </div>
+    <figure style="margin:0">
+      <figcaption class="muted" style="margin-bottom:.5rem">insurance-claims-adjuster/SKILL.md</figcaption>
+<pre class="code">---
+name: insurance-claims-adjuster
+description: Evaluate insurance claims and determine
+  settlements by reviewing evidence and interpreting
+  policy terms. Use when assessing a claim, drafting
+  a settlement or reviewing a claim decision.
+license: CC0-1.0
+metadata:
+  skillzeb-szi: "301365cf-7ca3-43c4-9f1b-9d1da874318a,9ff08e17-bc6f-4a0f-8f82-badb8fae9f79,83bc7049-2fe9-4846-ac34-6f5cd27db2e0"
+  skillzeb-set: "1.0.0"
+---
+
+# Insurance Claims Adjuster
+…</pre>
+      <p class="muted" style="font-size:.92rem">Those three SZIs are <a href="/skillset-explorer/#szi=301365cf-7ca3-43c4-9f1b-9d1da874318a">Analyse insurance claims</a>, <a href="/skillset-explorer/#szi=9ff08e17-bc6f-4a0f-8f82-badb8fae9f79">Evaluate life insurance claims</a> and <a href="/skillset-explorer/#szi=83bc7049-2fe9-4846-ac34-6f5cd27db2e0">Review claims settlement policies and procedures</a>. A person holding the same skills is described with the same identifiers.</p>
+    </figure>
+  </div>
+</section>
+
+<section class="band band--tint" aria-labelledby="tool-title" id="check">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="tool-title">Check and tag a SKILL.md.</h2>
+      <p>Paste a SKILL.md. Check it against the spec, then let skillzeb suggest the skills it exercises and write them into its metadata. Nothing leaves your browser.</p>
+    </div>
+    <div class="split">
+      <div>
+        <label class="lbl" for="md-in">SKILL.md</label>
+        <textarea class="field" id="md-in" spellcheck="false" style="min-height:24rem"></textarea>
+        <div class="btn-row" style="margin-top:1rem">
+          <div style="flex:1 1 12rem">
+            <label class="lbl" for="md-folder">Folder name <span class="muted" style="font-weight:400">(optional)</span></label>
+            <input class="field" id="md-folder" style="padding:.6rem .8rem" placeholder="the folder SKILL.md sits in">
+          </div>
+        </div>
+        <div class="btn-row" style="margin-top:1rem">
+          <button class="btn" type="button" id="md-check">Check against the spec</button>
+          <button class="btn btn--ghost" type="button" id="md-suggest">Suggest skillzeb skills</button>
+          <button class="btn btn--ghost" type="button" id="md-load">Load an example</button>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:1.3rem;margin-bottom:.25rem">Result</h3>
+        <p class="muted" id="md-summary">Run a check to see results here.</p>
+        <ul class="issues" id="md-issues"></ul>
+        <div id="md-suggest-box" hidden>
+          <h3 style="font-size:1.3rem;margin:1.75rem 0 .25rem">Suggested skills</h3>
+          <p class="muted" style="font-size:.93rem">Matched on the name and description. Tick the ones that fit, then add them.</p>
+          <ul class="suggest-list" id="md-suggestions"></ul>
+          <div class="btn-row" style="margin-top:1rem">
+            <button class="btn btn--signal" type="button" id="md-apply" disabled>Add to metadata</button>
+            <button class="btn btn--ghost" type="button" id="md-copy">Copy SKILL.md</button>
+            <button class="btn btn--ghost" type="button" id="md-download">Download</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="export-title">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="export-title">Turn skills into Agent Skills.</h2>
+      <p>Every export is a folder named to the spec, zipped and ready to install. They contain Markdown, CSV and JSON only — no scripts.</p>
+    </div>
+    <div class="doors">
+      <div class="door">
+        <h3>One skill</h3>
+        <p>Open any skill in the explorer and choose Download SKILL.md. The file describes the skill and how to assess and evidence it at its level and capacity.</p>
+        <div class="door-links"><a class="btn btn--small" href="/skillset-explorer/#szi=0688e6bf-6f96-471d-8d48-7c530bbf22ab">Try one</a></div>
+      </div>
+      <div class="door">
+        <h3>A whole search</h3>
+        <p>Filter the explorer — say, every capable welding skill at Certificate IV — and choose Package as Agent Skill. The agent gets the list plus instructions for tagging and matching.</p>
+        <div class="door-links"><a class="btn btn--small" href="/skillset-explorer/#q=welding&amp;l=14-14&amp;c=C">Try it</a></div>
+      </div>
+      <div class="door">
+        <h3>A template</h3>
+        <p>Any learning, community or verification template becomes an Agent Skill that walks a learner through its milestones and records the skills it grants.</p>
+        <div class="door-links"><a class="btn btn--small" href="/template-explorer/#project-learning-pblworks-making-space-change">Try one</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--tint" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="gallery-title">SKILL.md files in the skillzeb repository.</h2>
+      <p>Two kinds sit side by side: organic, describing what a person in a role can do, and inorganic, written for AI agents. Each is checked against the spec when the site is built.</p>
+    </div>
+    <ul class="gallery" id="gallery"><li class="muted">Loading…</li></ul>
+  </div>
+</section>
+
+<section class="band band--night" aria-labelledby="install-title">
+  <div class="wrap split">
+    <div>
+      <h2 id="install-title">Install, then trust but verify.</h2>
+      <p class="lede">A skill is a folder whose name matches the <code>name</code> in its SKILL.md. Unzip an export and put the folder where your agent looks for skills.</p>
+    </div>
+    <dl class="defs">
+      <dt>Claude Code</dt><dd><code>~/.claude/skills/&lt;name&gt;/</code> for you, or <code>.claude/skills/&lt;name&gt;/</code> inside a project for everyone working on it.</dd>
+      <dt>Claude apps</dt><dd>Upload the zipped folder as a custom skill.</dd>
+      <dt>Other agents</dt><dd>Any agent that supports the <a href="https://agentskills.io">Agent Skills</a> format loads the same folder.</dd>
+      <dt>Safety</dt><dd>Skills from elsewhere can include scripts. Read them before installing and scan them with <a href="https://github.com/cisco-ai-defense/skill-scanner">Cisco's skill-scanner</a>. Validate the format with <a href="https://github.com/agentskills/agentskills/tree/main/skills-ref">skills-ref</a>.</dd>
+    </dl>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+# skillzeb
+
+> skillzeb is a universal skill set for everyone and everything: 15,591 skills across 69 domains, levels 0–20 and four capacities, shared as Creative Commons CC0 (public domain). People, learning communities and AI agents use the same skills — each with a stable identifier (SZI) — to describe what someone or something can do.
+
+Everything below is static JSON served with CORS enabled. No key, no rate limit beyond GitHub Pages. Cite skills by SZI.
+
+## Start here
+
+- [API catalogue](https://www.skillzeb.io/api/v1/index.json): endpoints, counts, identifier rules
+- [Agent manifest](https://www.skillzeb.io/.well-known/agent.json): machine-readable description of every interface
+- [AI agent guide](https://www.skillzeb.io/agents/): how to search, cite and package skills
+
+## Data
+
+- [Compact skill index](https://www.skillzeb.io/api/v1/skills.min.json): every skill in one file (~4 MB), columns named in fields[]
+- [Domains](https://www.skillzeb.io/api/v1/domains.json): 69 domains, each with a full shard at /api/v1/domains/{slug}.json
+- [SZI lookup](https://www.skillzeb.io/api/v1/szi/00.json): /api/v1/szi/{first two characters of the SZI}.json
+- [Levels](https://www.skillzeb.io/api/v1/levels.json): 0 (universal) to 20 (doctoral)
+- [Capacities](https://www.skillzeb.io/api/v1/capacities.json): Aware, Capable, Knowledgeable, Natural
+- [Templates](https://www.skillzeb.io/api/v1/templates.json): learning, community, resource, verification and next-step templates
+
+## SKILL.md
+
+- [SKILL.md compatibility](https://www.skillzeb.io/skill-md/): tag any Agent Skill with skillzeb SZIs in metadata, or export skillzeb skills as Agent Skills
+- [Published SKILL.md files](https://www.skillzeb.io/api/v1/skill-md.json)
+- [Agent Skills specification](https://agentskills.io/specification)
+
+## Optional
+
+- [About the skill set](https://www.skillzeb.io/about/): domains, sources, levels and capacities explained
+- [Integrate](https://www.skillzeb.io/integrate/): for learning partners and system providers
+- [Source repository](https://github.com/selfdriven-octo/skillzeb)
+- [Litepaper](https://www.skillzeb.io/assets/pdfs/skillzeb-litepaper.pdf)

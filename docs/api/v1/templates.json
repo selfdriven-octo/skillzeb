@@ -1,0 +1,392 @@
+{
+  "set": "skillzeb universal skill set",
+  "version": "2.0.2",
+  "license": "CC0-1.0",
+  "generated": "2026-12-02T11:18:50.890Z",
+  "types": [
+    {
+      "name": "Community",
+      "code": "community"
+    },
+    {
+      "name": "Resource",
+      "code": "resource"
+    },
+    {
+      "name": "Project (Learning)",
+      "code": "project"
+    },
+    {
+      "name": "Verification",
+      "code": "verification"
+    },
+    {
+      "name": "Next Step",
+      "code": "nextstep"
+    }
+  ],
+  "templates": [
+    {
+      "name": "resource-cardano-ecc-registers",
+      "title": "Cardano Constitutional Committee - Eastern Council Registers",
+      "type": "resource",
+      "summary": "Registers and resources supporting the Eastern Council Governance Framework",
+      "domains": [
+        "Civics-Citizenship",
+        "Governance",
+        "Information Sciences",
+        "Information Technology",
+        "Infrastructure",
+        "Society & Culture"
+      ],
+      "szt": "98cfa30b-1219-4c9d-d314-08e29d7ce55a",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.resource.cardano-ecc-registers.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#resource-cardano-ecc-registers"
+    },
+    {
+      "name": "community-cardano-ecc",
+      "title": "Cardano Constitutional Committee - Eastern Council",
+      "type": "community",
+      "summary": "Cardano Constitutional Committee, Eastern Cardano Governance Framework",
+      "domains": [
+        "Civics-Citizenship",
+        "Governance",
+        "Information Sciences",
+        "Information Technology",
+        "Infrastructure",
+        "Society & Culture"
+      ],
+      "szt": "0a3e7796-114a-4bfb-f4f4-802753770294",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.community.cardano-ecc.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#community-cardano-ecc"
+    },
+    {
+      "name": "resource-dsociety-learn-ssi",
+      "title": "dSociety Learn SSI Resources",
+      "type": "resource",
+      "summary": "Resources (links etc) for Self-Sovereign Identity.",
+      "domains": [
+        "Civics-Citizenship",
+        "Governance",
+        "Information Sciences",
+        "Information Technology",
+        "Infrastructure",
+        "Society & Culture"
+      ],
+      "szt": "1ddc01f4-ba28-4efe-8c0c-95f6826b35cc",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.resource.dsociety-learn-ssi.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#resource-dsociety-learn-ssi"
+    },
+    {
+      "name": "verification-starter",
+      "title": "Verification Starter",
+      "type": "verification",
+      "summary": "A starter for building your own learning template.",
+      "domains": [
+        "*"
+      ],
+      "szt": "a8594a70-7998-4bb7-a549-a1f6fd16fc3f",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.verification.starter.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#verification-starter"
+    },
+    {
+      "name": "nextstep-starter",
+      "title": "Next Steps Starter",
+      "type": "nextstep",
+      "summary": "A starter for building your own next steps template.",
+      "domains": [
+        "Who Am I",
+        "Education",
+        "Governance",
+        "Next Steps"
+      ],
+      "szt": "0c7e9f9f-2e7a-4594-ac6d-023d5a6801df",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.nextstep.starter.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#nextstep-starter"
+    },
+    {
+      "name": "project-learning-starter",
+      "title": "Learning Project Starter",
+      "type": "project",
+      "summary": "A starter for building your own project template.",
+      "domains": [
+        "Who Am I",
+        "Education",
+        "Governance",
+        "Project Based Learning"
+      ],
+      "szt": "4192e23a-e009-492e-aeca-d191862b7b08",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.project.learning-starter.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#project-learning-starter"
+    },
+    {
+      "name": "community-starter",
+      "title": "Community Starter",
+      "type": "community",
+      "summary": "A community template starter.",
+      "domains": [
+        "Governance",
+        "Economics",
+        "Environment"
+      ],
+      "szt": "4192e23a-e009-492e-aeca-d191862b7b08",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.community.starter.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#community-starter"
+    },
+    {
+      "name": "project-learning-starter-science",
+      "title": "Science Learning Project Starter",
+      "type": "project",
+      "summary": "A starter for building your own science project template.",
+      "domains": [
+        "Who Am I",
+        "Education",
+        "Science",
+        "Project Based Learning"
+      ],
+      "szt": "'a6b0c1c4-a928-4a54-99dc-c09600007445",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.project.learning-starter-science.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#project-learning-starter-science"
+    },
+    {
+      "name": "project-learning-cardano-build-setting-up-a-stake-pool",
+      "title": "Setting Up a Cardano Stake Pool",
+      "type": "project",
+      "summary": "At the end of this learning project, a learner will be able to set up a Cardano stake pool.",
+      "domains": [
+        "Who Am I",
+        "Education",
+        "Information Sciences",
+        "Project Based Learning",
+        "Information Technology",
+        "Computer Sciences",
+        "Infrastructure"
+      ],
+      "szt": "b18235de-6bec-4205-9614-70dab9d6adb8",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.project.learning-cardano-build-setting-up-a-stake-pool.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#project-learning-cardano-build-setting-up-a-stake-pool"
+    },
+    {
+      "name": "resource-cardano-aiken",
+      "title": "Cardano Aiken Coding Resources",
+      "type": "resource",
+      "summary": "Resources Aiken coding or building an Aiken coding template.",
+      "domains": [
+        "Who Am I",
+        "Education",
+        "Information Sciences",
+        "Project Based Learning",
+        "Information Technology",
+        "Computer Sciences",
+        "Building",
+        "Languages"
+      ],
+      "szt": "841eaadc-3973-456d-b7ba-f82d55cdce4f",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.resource.cardano-aiken.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#resource-cardano-aiken"
+    },
+    {
+      "name": "project-learning-industrial-arts",
+      "title": "Major Learning Project for Industrial Arts",
+      "type": "project",
+      "summary": "Identify and investigate a specific need. Then create a system / product / environment / service as a solution to that identified need.",
+      "domains": [
+        "Who Am I",
+        "Education",
+        "Project Based Learning",
+        "Information Technology",
+        "Building",
+        "Design",
+        "Engineering",
+        "Construction"
+      ],
+      "szt": "bb709235-5eff-4f94-9302-1e76b933bdaf",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.project.learning-industrial-arts.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#project-learning-industrial-arts"
+    },
+    {
+      "name": "project-learning-pblworks-making-space-change",
+      "title": "Learning Project Making Space for Change (PBLWorks)",
+      "type": "project",
+      "summary": "Students are charged with the task of creating an environmentally sustainable redesign for a community space, such as a park, library, public square, empty lot, or community center. Students visit the space; research the local context, needs, resources, and constraints; and investigate principles of environmentally sustainable design. They engage in critique and revision processes that involve local community members and then present their solutions to key stakeholders",
+      "domains": [
+        "Who Am I",
+        "Education",
+        "Project Based Learning",
+        "Environment",
+        "Architecture",
+        "Design"
+      ],
+      "szt": "73bf826b-679e-45f6-93e0-0e1f541ce513",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.project.learning-pblworks-making-space-for-change.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#project-learning-pblworks-making-space-change"
+    },
+    {
+      "name": "project-pblworks-ultimate-design-challenge",
+      "title": "PBLworks Ultimate Design Challenge",
+      "type": "project",
+      "summary": "Product packaging often uses materials and processes that negatively affect the Earth. In your role as design engineers, use the engineering-design process and geometric modeling to redesign a product's packaging to render it more sustainable. Explore volume, surface area, and dimensions of complex shapes to develop prototypes that meet the product's packaging design constraints while limiting the packaging material used and/or waste generated.",
+      "domains": [
+        "Who Am I",
+        "Education",
+        "Project Based Learning",
+        "Design",
+        "Game Play"
+      ],
+      "szt": "b61adb8d-a8fb-4b1e-9cf4-b522934102aa",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.project.learning-pblworks-ultimate-design-challenge.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#project-pblworks-ultimate-design-challenge"
+    },
+    {
+      "name": "verification-mav100-reseller",
+      "title": "MAV100 Reseller",
+      "type": "verification",
+      "summary": "Theoretical, technical, and social dimensions of becoming a MAV100 reseller.",
+      "domains": [
+        "Who Am I",
+        "Authentic Learning",
+        "Education",
+        "Project Based Learning",
+        "Business",
+        "Communications",
+        "Economics-Business",
+        "Community Services",
+        "Retail"
+      ],
+      "szt": "",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.verification.mav100.reseller.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#verification-mav100-reseller"
+    },
+    {
+      "name": "resource-coding",
+      "title": "Coding Project Resources",
+      "type": "resource",
+      "summary": "Resources for building your own coding project template.",
+      "domains": [
+        "Who Am I",
+        "Project Based Learning",
+        "Computer Sciences",
+        "Computing Technologies",
+        "Information Sciences",
+        "Information Technology"
+      ],
+      "szt": "",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.resource.coding.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#resource-coding"
+    },
+    {
+      "name": "verification-cardano-drep-pioneer-program-workshop-kit",
+      "title": "Cardano DRep Pioneer Program Workshop Kit",
+      "type": "verification",
+      "summary": "Cardano DRep Pioneer Program Workshop Kit based on the IntersectMBO Lesson Program.",
+      "domains": [
+        "Governance",
+        "Economics",
+        "Environment",
+        "Civics-Citizenship",
+        "Community Services",
+        "Education",
+        "Information Technology",
+        "Social Context",
+        "Technologies"
+      ],
+      "szt": "0aba8587-d338-4cac-b1c4-1d0fad066ec6",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.verification.cardano-drep-pioneer-program-workshop-kit.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#verification-cardano-drep-pioneer-program-workshop-kit"
+    },
+    {
+      "name": "resourse-cardano-build-research-kit",
+      "title": "Cardano Build Research Resource Kit",
+      "type": "resource",
+      "summary": "Links to Cardano research that can be used as the basis for learning / project templates etc",
+      "domains": [
+        "Science",
+        "Information Technology",
+        "Social Context",
+        "Technologies"
+      ],
+      "szt": "55e6a5c8-e80e-4c13-8582-8145a41964fe",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.resource.cardano-build-research-kit.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#resourse-cardano-build-research-kit"
+    },
+    {
+      "name": "verification-commonlands-quiz",
+      "title": "Commonlands Quiz",
+      "type": "verification",
+      "summary": "Commonlands' empowers communities everywhere to create secure, tamperproof digital identities and community-verified land certificates which will be used to secure credit.",
+      "domains": [
+        "Business",
+        "Communications",
+        "Economics-Business",
+        "Community Services",
+        "Property"
+      ],
+      "szt": "",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.verification.commonlands-quiz.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#verification-commonlands-quiz"
+    },
+    {
+      "name": "resource-composed-rooftop-pool",
+      "title": "Composed Rooftop Pool Resource",
+      "type": "resource",
+      "summary": "Resources for composing a scene - from storytelling to reality-composing.  Blurring the boundary between simulation and existance.",
+      "domains": [
+        "Being Human",
+        "Who Am I",
+        "Languages",
+        "Environment",
+        "Creative & Performing Arts"
+      ],
+      "szt": "",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.resource.composed.rooftop-pool.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#resource-composed-rooftop-pool"
+    },
+    {
+      "name": "resource-transformer-starter",
+      "title": "Transformers Starter",
+      "type": "resource",
+      "summary": "For use with GenAI to transform design inputs (community worksheet) to processes based on 5W1H.",
+      "domains": [
+        "Being Human",
+        "Who Am I"
+      ],
+      "szt": "",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.resource.transformer-starter.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#resource-transformer-starter"
+    },
+    {
+      "name": "resource-transformer-starter",
+      "title": "Validator Starter",
+      "type": "resource",
+      "summary": "Cardano Network. Helios Language.",
+      "domains": [
+        "Information Technology",
+        "Society & Culture"
+      ],
+      "szt": "",
+      "version": "",
+      "url": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/templates/json/skillzeb.template.resource.validator-starter.json",
+      "explorer": "https://www.skillzeb.io/template-explorer/#resource-transformer-starter"
+    }
+  ]
+}

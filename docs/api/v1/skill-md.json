@@ -1,0 +1,123 @@
+{
+  "set": "skillzeb universal skill set",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "generated": "2026-12-02T11:18:50.890Z",
+  "spec": "https://agentskills.io/specification",
+  "skills": [
+    {
+      "name": "selfdriven-digital-interaction-framework",
+      "folder": "selfdriven-digital-interaction-framework",
+      "description": "Build content, webapps, and documentation based on the selfdriven Digital Interaction Framework — the layered trust architecture for digital relationships. Use when the user mentions trust layers, digital interaction framework, relationship lifecycle, agent network, trust tiers, policy stacks, risk calibration, transactional vs interactional, fidelity/confidence/provenance, or Architecture Decision Records (ADRs) in the selfdriven context.",
+      "intelligence": "inorganic (agent)",
+      "path": "skills/intelligence/inorganic/selfdriven/selfdriven-digital-interaction-framework/SKILL.md",
+      "github": "https://github.com/selfdriven-octo/skillzeb/tree/main/skills/intelligence/inorganic/selfdriven/selfdriven-digital-interaction-framework",
+      "raw": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/skills/intelligence/inorganic/selfdriven/selfdriven-digital-interaction-framework/SKILL.md",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "name": "selfdriven-ecosystem",
+      "folder": "selfdriven-ecosystem",
+      "description": "Build selfdriven Foundation ecosystem properties — branded webapps, documents, APIs, and organisational frameworks. Use when the user mentions selfdriven, selfdriven.money, KERI/ACDC identity, Areas of Focus, Human Conductor models, or the selfdriven brand palette (flamingo #C8442F).",
+      "intelligence": "inorganic (agent)",
+      "path": "skills/intelligence/inorganic/selfdriven/selfdriven-ecosystem/SKILL.md",
+      "github": "https://github.com/selfdriven-octo/skillzeb/tree/main/skills/intelligence/inorganic/selfdriven/selfdriven-ecosystem",
+      "raw": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/skills/intelligence/inorganic/selfdriven/selfdriven-ecosystem/SKILL.md",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "name": "selfdriven-interactive-info-site-build",
+      "folder": "selfdriven-interactive-info-site-build",
+      "description": "Build selfdriven-branded interactive info websites from conceptual sketches, notebook photos, or framework descriptions. Use when the user wants to turn notes, sketches, diagrams, or conceptual frameworks into a polished single-file HTML interactive site with the selfdriven brand system — especially for KERI/ACDC trust architecture, digital interaction frameworks, or any selfdriven knowledge base content.",
+      "intelligence": "inorganic (agent)",
+      "path": "skills/intelligence/inorganic/selfdriven/selfdriven-interactive-info-site-build/SKILL.md",
+      "github": "https://github.com/selfdriven-octo/skillzeb/tree/main/skills/intelligence/inorganic/selfdriven/selfdriven-interactive-info-site-build",
+      "raw": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/skills/intelligence/inorganic/selfdriven/selfdriven-interactive-info-site-build/SKILL.md",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "name": "computer-and-information-systems-manager",
+      "folder": "computer-and-information-systems-manager",
+      "description": "Ability to plan, direct, and oversee the development, operation, and governance of information systems to meet organisational objectives. Includes aligning technology strategy with business needs, managing teams and resources, ensuring system reliability and security, overseeing budgets and vendors, and governing risk and compliance. Applies across public and private sector contexts and is independent of specific technologies or platforms, with human accountability retained for strategic decisions, assurance, and outcomes.",
+      "intelligence": "organic (human)",
+      "path": "skills/intelligence/organic-human/human/computer-and-information-systems-manager/SKILL.md",
+      "github": "https://github.com/selfdriven-octo/skillzeb/tree/main/skills/intelligence/organic-human/human/computer-and-information-systems-manager",
+      "raw": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/skills/intelligence/organic-human/human/computer-and-information-systems-manager/SKILL.md",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "name": "industrial-engineer",
+      "folder": "industrial-engineer",
+      "description": "Ability to analyse, design, optimise, and improve systems that integrate people, processes, technology, and resources to meet defined performance, quality, cost, and safety requirements. Includes applying engineering, statistical, and systems methods to model workflows, identify inefficiencies, evaluate trade-offs, and implement improvements across operations and supply chains. Applies across manufacturing, services, logistics, healthcare, and infrastructure contexts and is independent of specific tools or industries, with human accountability retained for decisions, outcomes, and impacts.",
+      "intelligence": "organic (human)",
+      "path": "skills/intelligence/organic-human/human/industrial-engineer/SKILL.md",
+      "github": "https://github.com/selfdriven-octo/skillzeb/tree/main/skills/intelligence/organic-human/human/industrial-engineer",
+      "raw": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/skills/intelligence/organic-human/human/industrial-engineer/SKILL.md",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "name": "insurance-claims-adjuster",
+      "folder": "insurance-claims-adjuster",
+      "description": "",
+      "intelligence": "organic (human)",
+      "path": "skills/intelligence/organic-human/human/insurance-claims-adjuster/SKILL.md",
+      "github": "https://github.com/selfdriven-octo/skillzeb/tree/main/skills/intelligence/organic-human/human/insurance-claims-adjuster",
+      "raw": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/skills/intelligence/organic-human/human/insurance-claims-adjuster/SKILL.md",
+      "valid": false,
+      "issues": [
+        "missing description"
+      ]
+    },
+    {
+      "name": "insurance-underwriter",
+      "folder": "insurance-underwriter",
+      "description": "",
+      "intelligence": "organic (human)",
+      "path": "skills/intelligence/organic-human/human/insurance-underwriter/SKILL.md",
+      "github": "https://github.com/selfdriven-octo/skillzeb/tree/main/skills/intelligence/organic-human/human/insurance-underwriter",
+      "raw": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/skills/intelligence/organic-human/human/insurance-underwriter/SKILL.md",
+      "valid": false,
+      "issues": [
+        "missing description"
+      ]
+    },
+    {
+      "name": "mechanical-engineer",
+      "folder": "mechanical-engineer",
+      "description": "Ability to design, analyse, test, and maintain mechanical systems and components that meet defined functional, safety, and performance requirements. Includes applying engineering principles to materials, structures, thermodynamics, fluid mechanics, and motion systems; producing and interpreting technical designs and specifications; validating designs through analysis and testing; and supporting manufacture, operation, and lifecycle management. Applies across industrial, infrastructure, energy, manufacturing, and product contexts and is independent of specific tools or industries, with human accountability retained for safety, compliance, and outcomes.",
+      "intelligence": "organic (human)",
+      "path": "skills/intelligence/organic-human/human/mechanical-engineer/SKILL.md",
+      "github": "https://github.com/selfdriven-octo/skillzeb/tree/main/skills/intelligence/organic-human/human/mechanical-engineer",
+      "raw": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/skills/intelligence/organic-human/human/mechanical-engineer/SKILL.md",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "name": "project-management-specialist",
+      "folder": "project-management-specialist",
+      "description": "Ability to plan, coordinate, and control projects to achieve defined objectives within agreed scope, time, cost, quality, and risk constraints. Includes defining project plans, managing resources and stakeholders, tracking progress, addressing issues and risks, and adapting delivery in response to change. Applies across technical, organisational, infrastructure, and service contexts and is independent of specific methodologies or tools, with human accountability retained for decisions, governance, and outcomes.",
+      "intelligence": "organic (human)",
+      "path": "skills/intelligence/organic-human/human/project-management-specialist/SKILL.md",
+      "github": "https://github.com/selfdriven-octo/skillzeb/tree/main/skills/intelligence/organic-human/human/project-management-specialist",
+      "raw": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/skills/intelligence/organic-human/human/project-management-specialist/SKILL.md",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "name": "software-developer",
+      "folder": "software-developer",
+      "description": "Ability to design, implement, test, deploy, and maintain software systems that meet defined requirements. Includes translating specifications into executable code, applying appropriate programming and design practices, managing changes over time, and operating software in production environments. Applies across application, platform, and infrastructure-adjacent contexts and is independent of specific languages, frameworks, or tools. Work may be performed individually or collaboratively and may be supported by automation or artificial intelligence, with human accountability retained for correctness, security, and outcomes.",
+      "intelligence": "organic (human)",
+      "path": "skills/intelligence/organic-human/human/software-developer/SKILL.md",
+      "github": "https://github.com/selfdriven-octo/skillzeb/tree/main/skills/intelligence/organic-human/human/software-developer",
+      "raw": "https://raw.githubusercontent.com/selfdriven-octo/skillzeb/main/skills/intelligence/organic-human/human/software-developer/SKILL.md",
+      "valid": true,
+      "issues": []
+    }
+  ]
+}

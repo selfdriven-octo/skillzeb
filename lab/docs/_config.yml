@@ -1,0 +1,20 @@
+title: "skillzeb"
+description: "A universal skill set for everyone and everything: 15,000+ skills across 69 domains, shared as CC0 and readable by people and AI agents alike."
+url: "https://www.skillzeb.io"
+baseurl: ""
+lang: en-AU
+
+# Serve /.well-known/agent.json (Jekyll skips dot-folders unless included)
+include:
+  - .well-known
+
+defaults:
+  - scope:
+      path: "pages"
+      type: "pages"
+    values:
+      layout: skillzeb
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

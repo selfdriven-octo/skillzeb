@@ -1,0 +1,76 @@
+{
+  "name": "skillzeb",
+  "description": "A universal skill set for everyone and everything. Search, cite and package skills that people, communities and AI agents share.",
+  "url": "https://www.skillzeb.io",
+  "provider": {
+    "name": "selfdriven Foundation",
+    "url": "https://selfdriven.foundation"
+  },
+  "license": "CC0-1.0",
+  "version": "1.0.0",
+  "documentation": "https://www.skillzeb.io/agents/",
+  "llms": "https://www.skillzeb.io/llms.txt",
+  "authentication": "none",
+  "interfaces": [
+    {
+      "type": "static-json-api",
+      "url": "https://www.skillzeb.io/api/v1/index.json",
+      "cors": true,
+      "readOnly": true
+    },
+    {
+      "type": "webmcp",
+      "page": "https://www.skillzeb.io/skillset-explorer/",
+      "note": "Tools registered with document.modelContext when the browser supports WebMCP.",
+      "tools": [
+        "search_skills",
+        "get_skill",
+        "list_domains",
+        "skill_to_skill_md",
+        "search_templates"
+      ]
+    },
+    {
+      "type": "agent-skills",
+      "url": "https://www.skillzeb.io/skill-md/",
+      "spec": "https://agentskills.io/specification",
+      "metadataKeys": {
+        "skillzeb-szi": "Comma-separated SZIs the skill exercises",
+        "skillzeb-set": "Skill set version, e.g. 1.0.0"
+      }
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "search_skills",
+      "description": "Find skills by text, domain, level, capacity or source.",
+      "how": "/api/v1/skills.min.json"
+    },
+    {
+      "id": "get_skill",
+      "description": "Resolve an SZI to its full record.",
+      "how": "/api/v1/szi/{xx}.json"
+    },
+    {
+      "id": "list_domains",
+      "description": "List the 69 domains and their skill counts.",
+      "how": "/api/v1/domains.json"
+    },
+    {
+      "id": "skill_to_skill_md",
+      "description": "Turn a skill or a set of skills into an Agent Skill (SKILL.md).",
+      "how": "https://www.skillzeb.io/skillset-explorer/"
+    },
+    {
+      "id": "search_templates",
+      "description": "Find templates that require or grant skills.",
+      "how": "/api/v1/templates.json"
+    }
+  ],
+  "counts": {
+    "skills": 15591,
+    "domains": 69
+  },
+  "repository": "https://github.com/selfdriven-octo/skillzeb",
+  "updated": "2026-12-02T11:18:50.890Z"
+}

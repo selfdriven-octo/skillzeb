@@ -1,0 +1,284 @@
+{
+  "set": "skillzeb universal skill set",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "generated": "2026-12-02T11:18:50.890Z",
+  "levels": [
+    {
+      "level": 0,
+      "name": "Level 0",
+      "code": "00",
+      "phase": "Universal",
+      "typical": "There is no level as such for the skill.",
+      "notes": [],
+      "szi": "a28ad783-95f1-42d1-9f88-86a1ea28ff4d",
+      "count": 61
+    },
+    {
+      "level": 1,
+      "name": "Level 1",
+      "code": "01",
+      "phase": "Introduction to learning",
+      "typical": "Preschool / Kindergarten",
+      "notes": [
+        "Understanding of Self"
+      ],
+      "szi": "aae87247-0d7e-4e31-ac9d-6d88fec1055b",
+      "count": 54
+    },
+    {
+      "level": 2,
+      "name": "Level 2",
+      "code": "02",
+      "phase": "Introduction to learning",
+      "typical": "Year 1/2",
+      "notes": [
+        "Understanding of Self"
+      ],
+      "szi": "46fbf14c-5425-46ac-a283-c27a7f371f27",
+      "count": 5
+    },
+    {
+      "level": 3,
+      "name": "Level 3",
+      "code": "03",
+      "phase": "Introduction to learning",
+      "typical": "Year 3/4",
+      "notes": [
+        "Understanding of Self"
+      ],
+      "szi": "661005bf-d042-4575-82e1-59f4c0e5a878",
+      "count": 7
+    },
+    {
+      "level": 4,
+      "name": "Level 4",
+      "code": "04",
+      "phase": "Introduction to learning",
+      "typical": "Year 5/6",
+      "notes": [
+        "Understanding of Self"
+      ],
+      "szi": "04346d7e-9e57-43b2-9050-0201f1de84a2",
+      "count": 7
+    },
+    {
+      "level": 5,
+      "name": "Level 5",
+      "code": "05",
+      "phase": "Consolidation",
+      "typical": "Year 7",
+      "notes": [
+        "Middle School",
+        "High School"
+      ],
+      "szi": "b151b6dd-7df2-4f87-a6ca-640213f654c0",
+      "count": 4
+    },
+    {
+      "level": 6,
+      "name": "Level 6",
+      "code": "06",
+      "phase": "Consolidation",
+      "typical": "Year 8",
+      "notes": [
+        "Middle School",
+        "High School"
+      ],
+      "szi": "621fb8b7-8610-42d1-b8b2-a1180b5e419b",
+      "count": 212
+    },
+    {
+      "level": 7,
+      "name": "Level 7",
+      "code": "07",
+      "phase": "Consolidation",
+      "typical": "Year 9",
+      "notes": [
+        "Middle School",
+        "High School"
+      ],
+      "szi": "7b912643-e119-4d3d-ae91-7ab6414a96cd",
+      "count": 26
+    },
+    {
+      "level": 8,
+      "name": "Level 8",
+      "code": "08",
+      "phase": "Consolidation",
+      "typical": "Year 10",
+      "notes": [
+        "Middle School",
+        "High School"
+      ],
+      "szi": "d4691d2e-ff95-4dca-8074-93d96964061f",
+      "count": 9
+    },
+    {
+      "level": 9,
+      "name": "Level 9",
+      "code": "09",
+      "phase": "Consolidation",
+      "typical": "Year 11",
+      "notes": [
+        "Middle School",
+        "High School"
+      ],
+      "szi": "dc867415-9e6c-44e3-acff-3d215b614571",
+      "count": 4
+    },
+    {
+      "level": 10,
+      "name": "Level 10",
+      "code": "10",
+      "phase": "Consolidation",
+      "typical": "Year 12",
+      "notes": [
+        "Middle School",
+        "High School"
+      ],
+      "szi": "b492be0b-5440-4fe8-af79-aa341ad4e69c",
+      "count": 5
+    },
+    {
+      "level": 11,
+      "name": "Level 11",
+      "code": "11",
+      "phase": "Focused",
+      "typical": "Cert I",
+      "notes": [
+        "Technical Focused",
+        "Training",
+        "University"
+      ],
+      "szi": "2cc7df59-9795-430b-b9e3-3b759f35e18c",
+      "count": 405
+    },
+    {
+      "level": 12,
+      "name": "Level 12",
+      "code": "12",
+      "phase": "Focused",
+      "typical": "Cert II",
+      "notes": [
+        "Technical Focused",
+        "Training",
+        "University"
+      ],
+      "szi": "7fb8c0a2-07f9-46ce-8336-01e1ceaceb03",
+      "count": 2614
+    },
+    {
+      "level": 13,
+      "name": "Level 13",
+      "code": "13",
+      "phase": "Focused",
+      "typical": "Cert III",
+      "notes": [
+        "Technical Focused",
+        "Training",
+        "University"
+      ],
+      "szi": "87fcc77a-e1f0-402d-8dc9-c1a2aa67c5bc",
+      "count": 5174
+    },
+    {
+      "level": 14,
+      "name": "Level 14",
+      "code": "14",
+      "phase": "Focused",
+      "typical": "Cert IV",
+      "notes": [
+        "Technical Focused",
+        "Training",
+        "University"
+      ],
+      "szi": "b24762a5-dd0c-409f-bd26-e569fc0ce4a8",
+      "count": 3662
+    },
+    {
+      "level": 15,
+      "name": "Level 15",
+      "code": "15",
+      "phase": "Focused",
+      "typical": "Diploma",
+      "notes": [
+        "Technical Focused",
+        "Training",
+        "University"
+      ],
+      "szi": "d59c9dff-d872-479e-81cd-615c1636529d",
+      "count": 1
+    },
+    {
+      "level": 16,
+      "name": "Level 16",
+      "code": "16",
+      "phase": "Focused",
+      "typical": "Associate Degree, Advanced Diploma",
+      "notes": [
+        "Technical Focused",
+        "Training",
+        "University"
+      ],
+      "szi": "b5963f8c-12ad-4122-b6f8-887fa5d1ab87",
+      "count": 3336
+    },
+    {
+      "level": 17,
+      "name": "Level 17",
+      "code": "17",
+      "phase": "Focused",
+      "typical": "Bachelor Degree",
+      "notes": [
+        "Technical Focused",
+        "Training",
+        "University"
+      ],
+      "szi": "659e209e-d90d-4af6-94b2-79b44807f8e6",
+      "count": 1
+    },
+    {
+      "level": 18,
+      "name": "Level 18",
+      "code": "18",
+      "phase": "Focused",
+      "typical": "Graduate Diploma, Graduate Certificate, Bachelor Honours Degree",
+      "notes": [
+        "Technical Focused",
+        "Training",
+        "University"
+      ],
+      "szi": "e23e0375-a898-4308-90fa-07f45646cbf3",
+      "count": 1
+    },
+    {
+      "level": 19,
+      "name": "Level 19",
+      "code": "19",
+      "phase": "Focused",
+      "typical": "Masters Degree",
+      "notes": [
+        "Technical Focused",
+        "Training",
+        "University"
+      ],
+      "szi": "65cd07fe-f1db-40ee-966f-c32226eb0543",
+      "count": 1
+    },
+    {
+      "level": 20,
+      "name": "Level 20",
+      "code": "20",
+      "phase": "Focused",
+      "typical": "Doctoral Degree",
+      "notes": [
+        "Technical Focused",
+        "Training",
+        "University"
+      ],
+      "szi": "917e49a5-2bcf-4a0e-9559-8a1a87175e3e",
+      "count": 2
+    }
+  ]
+}

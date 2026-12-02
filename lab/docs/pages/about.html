@@ -1,0 +1,162 @@
+---
+layout: skillzeb
+title: About the skill set
+description: "Why skillzeb exists, what the universal skill set is, and how its domains, sources, levels and capacities work."
+permalink: /about/
+nav: about
+jsonld:
+  "@context": "https://schema.org"
+  "@type": "DefinedTermSet"
+  name: "skillzeb universal skill set"
+  url: "https://www.skillzeb.io/about/"
+  license: "https://creativecommons.org/publicdomain/zero/1.0/"
+  publisher:
+    "@type": "Organization"
+    name: "selfdriven Foundation"
+---
+
+<section class="page-hero">
+  <div class="wrap">
+    <h1>About the skill set</h1>
+    <p class="lede">A universal set of skills for use by anyone or anything — a person, a project, a community or an intelligent machine.</p>
+  </div>
+</section>
+
+<section class="band band--tight">
+  <div class="wrap">
+    <div class="facts">
+      <div><b>{{ site.data.skillzeb.labels.skills }}</b><span>skills</span></div>
+      <div><b>{{ site.data.skillzeb.labels.domains }}</b><span>domains, from Being Human to Governance</span></div>
+      <div><b>0–20</b><span>levels, preschool to doctorate</span></div>
+      <div><b>4</b><span>capacities: aware, capable, knowledgeable, natural</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="why-title" style="padding-top:1rem">
+  <div class="wrap split">
+    <div>
+      <h2 id="why-title">Why a common set.</h2>
+      <p>Learning happens constantly and anywhere, so learners and the people who support them need a shared way to say what has been learned. To speak a common language you need common nouns — here, skills. They have to be universal to work for global learning, and they have to work for intelligent machines too, so we can understand what they can do using the same set.</p>
+    </div>
+    <dl class="defs">
+      <dt>Learner driven</dt><dd>Learning partners can support the same learner without necessarily knowing each other, because they describe growth in the same terms.</dd>
+      <dt>Measured by activity</dt><dd>Growth is recorded against common skills as it happens, not only when a course ends.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="band band--tint" aria-labelledby="what-title">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="what-title">What the set is.</h2>
+      <p>For now the selfdriven Foundation curates the set from community requests. In time the skillzeb community, including a <a href="https://en.wikipedia.org/wiki/Decentralized_autonomous_organization">DAO</a>, will take over curation.</p>
+    </div>
+    <dl class="defs">
+      <dt>Inclusive</dt><dd>It builds on existing skill sets and is extensible — communities can <a href="https://forms.gle/Z9eNBDbZmZdsb2nx8">register their own skills</a>.</dd>
+      <dt>Open</dt><dd>Shared under <a href="https://creativecommons.org/share-your-work/public-domain/cc0/">Creative Commons CC0</a>, so any learning ecosystem can use it freely.</dd>
+      <dt>Accessible</dt><dd>Download it, call the <a href="/agents/">JSON API</a>, use it inside the selfdriven apps, or read it on-chain.</dd>
+      <dt>On-chain</dt><dd>Published on the Cardano blockchain, which makes the set immutable and publicly accessible. See <a href="https://selfdriven.education/getting-on-chain">getting on-chain</a>.</dd>
+      <dt>Multilingual</dt><dd>Human language codes follow <a href="https://github.com/haliaeetus/iso-639">ISO 639</a>.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="levels-title" id="levels">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="levels-title">Levels: how deep a skill goes.</h2>
+      <p>Twenty-one levels in four phases. Level 0 is for skills with no level as such — you have either done it or not, like setting up an on-chain wallet.</p>
+    </div>
+    <div class="phase-bar" aria-hidden="true">
+      <div><b>Universal</b><span>0</span></div>
+      <div><b>Introduction to learning</b><span>1–4</span></div>
+      <div><b>Consolidation</b><span>5–10</span></div>
+      <div><b>Focused</b><span>11–20</span></div>
+    </div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Level</th><th>Phase</th><th>Typical use</th><th class="num">Skills</th><th>SZI</th></tr></thead>
+        <tbody>
+          {% for l in site.data.skillzeb.levels %}<tr><td><b>{{ l.level }}</b></td><td>{{ l.phase }}</td><td>{{ l.typical }}</td><td class="num"><a href="/skillset-explorer/#l={{ l.level }}-{{ l.level }}">{{ l.label }}</a></td><td class="mono">{{ l.szi }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band band--tint" aria-labelledby="caps-title" id="capacities">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="caps-title">Capacities: how well it is held.</h2>
+      <p>The same skill can be held at four capacities, from knowing it exists to doing it without thinking.</p>
+    </div>
+    <div class="cap-grid">
+      {% for c in site.data.skillzeb.capacities %}<div>
+        <span class="cap" data-c="{{ c.code }}">{{ c.code }}</span>
+        <h4>{{ c.name }}</h4>
+        <p>{{ c.description }}</p>
+        <p class="mono" style="font-size:.75rem;margin-top:.6rem">{{ c.szi }}</p>
+      </div>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="domains-title" id="domains">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="domains-title">Domains: where a skill belongs.</h2>
+      <p>The first two are about being human and knowing yourself; the rest follow curriculum areas and industries. Each count opens the explorer.</p>
+    </div>
+    <div class="note" style="margin-top:0">
+      <p><b>Being Human</b> holds uniquely human skills — wabi-sabi (侘寂), the ability to be inefficient, living in the now. See the <a href="/assets/img/selfdriven-skills-uniquely-human-dark.png">uniquely human skills map</a> (<a href="/assets/pdfs/selfdriven-skills-uniquely-human-dark.pdf">PDF</a>) and <a href="https://selfdriven.ai/research">selfdriven.ai/research</a>.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Code</th><th>Domain</th><th class="num">Skills</th><th>SZI</th></tr></thead>
+        <tbody>
+          {% for d in site.data.skillzeb.domains %}<tr><td class="mono">{{ d.code }}</td><td><b>{{ d.name }}</b></td><td class="num">{% if d.count > 0 %}<a href="/skillset-explorer/#d={{ d.slug }}">{{ d.label }}</a>{% else %}<span class="muted">0</span>{% endif %}</td><td class="mono">{{ d.szi }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band band--tint" aria-labelledby="sources-title" id="sources">
+  <div class="wrap split">
+    <div>
+      <h2 id="sources-title">Sources: where skills come from.</h2>
+      <p>Most skills are collated from existing training handbooks, so learners get credit in terms employers and institutions already use. The rest come from selfdriven's own project-based learning and from communities.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Code</th><th>Source</th><th class="num">Skills</th></tr></thead>
+        <tbody>
+          {% for s in site.data.skillzeb.sources %}<tr><td class="mono">{{ s.code }}</td><td>{{ s.name }}</td><td class="num">{% if s.count > 0 %}<a href="/skillset-explorer/#s={{ s.slug }}">{{ s.label }}</a>{% else %}<span class="muted">0</span>{% endif %}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="trust-title">
+  <div class="wrap split">
+    <div>
+      <h2 id="trust-title">Trust, access and getting started.</h2>
+      <p>Talk to us about using the skill set in your community: <a href="mailto:hello@selfdriven.foundation">hello@selfdriven.foundation</a>.</p>
+    </div>
+    <ul class="link-cols" style="columns:1">
+      <li><a href="https://selfdriven.foundation/trust">Trust</a>: establishing who you are, on-chain</li>
+      <li><a href="https://drive.google.com/file/d/1C7GDqb5k5kzG_quUoZstVLTK2O80fdAQ">API (PDF)</a>: access the set through the selfdriven API</li>
+      <li><a href="https://drive.google.com/file/d/1WH_kZ4FqIJHer8-90cWBD0KBFq1kvNhb/view?usp=sharing">On-chain (PDF)</a>: access the set on Cardano</li>
+      <li><a href="/assets/pdfs/selfdriven-trust.pdf">Skills validation (PDF)</a>: trust in issued achievements and their skills</li>
+      <li><a href="https://selfdriven.foundation/templates">About templates</a></li>
+      <li><a href="https://selfdriven.foundation/identity">selfdriven Identity</a></li>
+      <li><a href="https://github.com/hyperledger/identus">Hyperledger Identus</a> (formerly Atala PRISM)</li>
+      <li><a href="https://xapi.com">Experience API (xAPI)</a></li>
+    </ul>
+  </div>
+</section>
