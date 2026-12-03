@@ -8,10 +8,10 @@
   const zebra = document.querySelector('.zebra');
   let data = null; let timer = 0; let loading = false;
 
-  // Motion: the stripes run for 8 seconds after the page loads, then hold
-  // still. Typing in the search box starts them again until 8 seconds after
+  // Motion: the stripes run for 6 seconds after the page loads, then hold
+  // still. Typing in the search box starts them again until 6 seconds after
   // the last key press. Pausing keeps their position, so nothing jumps.
-  const RUN_MS = 8000; let motionTimer = 0;
+  const RUN_MS = 6000; let motionTimer = 0;
   function runStripes() {
     zebra.classList.remove('paused');
     clearTimeout(motionTimer);
