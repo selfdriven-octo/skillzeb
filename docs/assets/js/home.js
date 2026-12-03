@@ -8,6 +8,17 @@
   const zebra = document.querySelector('.zebra');
   let data = null; let timer = 0; let loading = false;
 
+  // Motion: the stripes run for 8 seconds after the page loads, then hold
+  // still. Typing in the search box starts them again until 8 seconds after
+  // the last key press. Pausing keeps their position, so nothing jumps.
+  const RUN_MS = 8000; let motionTimer = 0;
+  function runStripes() {
+    zebra.classList.remove('paused');
+    clearTimeout(motionTimer);
+    motionTimer = setTimeout(() => zebra.classList.add('paused'), RUN_MS);
+  }
+  runStripes();
+
   async function ensureData() {
     if (data) return data;
     if (!loading) { loading = true; status.textContent = 'Loading the skill set…'; }
@@ -58,7 +69,7 @@
 
   if (input) {
     input.addEventListener('focus', ensureData, { once: true });
-    input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 110); });
+    input.addEventListener('input', () => { runStripes(); clearTimeout(timer); timer = setTimeout(run, 110); });
     document.getElementById('hero-search').addEventListener('submit', (e) => {
       e.preventDefault();
       const q = input.value.trim();

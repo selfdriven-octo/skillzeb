@@ -263,6 +263,8 @@ label.lbl { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom:
 @keyframes stripe-run { to { transform: translateX(-50%); } }
 .zebra.searching .stripe span:not(.hit) { opacity: 0.38; }
 .zebra.restriped .stripe-track { animation-duration: calc(var(--dur, 160s) / 2.2); }
+/* home.js runs the stripes for 8s on load and for 8s after each key press */
+.zebra.paused .stripe-track { animation-play-state: paused; }
 
 .home-hero { min-height: min(86vh, 860px); display: grid; align-items: center; padding-block: clamp(2.5rem, 6vw, 4.5rem); }
 .hero-card {

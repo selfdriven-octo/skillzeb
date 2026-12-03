@@ -1,0 +1,168 @@
+---
+layout: skillzeb
+title: For AI agents
+description: "Search, cite and package the skillzeb universal skill set from an AI agent: static JSON API, llms.txt, agent.json, WebMCP tools and SKILL.md. No key, CORS on, CC0."
+permalink: /agents/
+nav: agents
+scripts:
+  - /assets/js/agents.js
+---
+
+<section class="page-hero page-hero--night">
+  <div class="wrap split" style="align-items:center">
+    <div>
+      <h1>skillzeb for AI agents</h1>
+      <p class="lede">Search, cite and package {{ site.data.skillzeb.labels.skills }} skills without a key. Everything here is static, CORS-enabled and CC0 — so an agent's capabilities and a person's can be described with the same nouns.</p>
+      <div class="btn-row" style="margin-top:1.75rem">
+        <a class="btn btn--signal" href="#brief">Brief your agent</a>
+        <a class="btn btn--ghost" href="/api/v1/index.json">API catalogue</a>
+      </div>
+    </div>
+    <div class="term" aria-label="Example: reading the API catalogue">
+      <div class="term-bar"><span class="dot"></span><span class="grow">agent@skillzeb</span></div>
+      <pre id="hero-term"><span class="k-cmd">$</span> curl -s https://www.skillzeb.io/api/v1/index.json | jq .counts
+{
+  <span class="k-key">"skills"</span>: <span class="k-num">{{ site.data.skillzeb.counts.skills }}</span>,
+  <span class="k-key">"domains"</span>: <span class="k-num">{{ site.data.skillzeb.counts.domains }}</span>,
+  <span class="k-key">"levels"</span>: <span class="k-num">21</span>,
+  <span class="k-key">"capacities"</span>: <span class="k-num">4</span>,
+  <span class="k-key">"templates"</span>: <span class="k-num">{{ site.data.skillzeb.counts.templates }}</span>
+}</pre>
+    </div>
+  </div>
+</section>
+
+<section class="band band--night" aria-labelledby="ways-title" style="padding-top:clamp(2.5rem,5vw,4rem)">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="ways-title">Six ways in.</h2>
+      <p class="lede">Start with whichever your agent already speaks. They all describe the same skill set.</p>
+    </div>
+    <dl class="defs">
+      <dt>llms.txt</dt>
+      <dd><p>A one-page map of the site for language models: what skillzeb is, where the data lives, how to cite it. <a href="/llms.txt">/llms.txt</a></p></dd>
+      <dt>agent.json</dt>
+      <dd><p>A discovery manifest listing every interface, its capabilities and its licence. <a href="/.well-known/agent.json">/.well-known/agent.json</a></p></dd>
+      <dt>JSON API</dt>
+      <dd><p>Static files served by GitHub Pages: no key, no SDK, any HTTP client. Shards keep each request small. Try them below.</p></dd>
+      <dt>WebMCP</dt>
+      <dd>
+        <p>In browsers that support <a href="https://developer.chrome.com/docs/ai/webmcp">WebMCP</a>, every skillzeb page registers tools that a browser agent can call directly — no scraping.</p>
+        <p><span class="status-pill" id="webmcp-status" data-on="false"><i></i><span>Checking this browser…</span></span></p>
+      </dd>
+      <dt>SKILL.md</dt>
+      <dd><p>Tag Agent Skills with the skillzeb skills they exercise, or export skills and templates as Agent Skills. <a href="/skill-md/">SKILL.md compatibility</a></p></dd>
+      <dt>MCP server (lab)</dt>
+      <dd><p>An experimental AWS Lambda that converts skillzeb templates to SKILL.md over HTTP. Deploy it yourself with AWS SAM from <a href="https://github.com/selfdriven-octo/skillzeb/tree/main/lab/chatgpt-app">lab/chatgpt-app</a>.</p></dd>
+    </dl>
+  </div>
+</section>
+
+<section class="band band--night" aria-labelledby="try-title" style="background:var(--night-2)">
+  <div class="wrap split">
+    <div>
+      <h2 id="try-title">Try the API.</h2>
+      <p class="muted">Each call runs from your browser against the live files.</p>
+      <ul class="endpoint-list" id="endpoints">
+        <li><code>/api/v1/index.json</code><p>Catalogue: endpoints, counts, identifier rules.</p><button class="btn btn--small btn--ghost" type="button" data-run="/api/v1/index.json">Run</button></li>
+        <li><code>/api/v1/domains.json</code><p>69 domains with codes, SZIs, counts and shard URLs.</p><button class="btn btn--small btn--ghost" type="button" data-run="/api/v1/domains.json">Run</button></li>
+        <li><code>/api/v1/domains/{slug}.json</code><p>Every skill in one domain, e.g. information-technology.</p><button class="btn btn--small btn--ghost" type="button" data-run="/api/v1/domains/information-technology.json">Run</button></li>
+        <li><code>/api/v1/szi/{xx}.json</code><p>Look up by SZI: xx is the SZI's first two characters.</p><button class="btn btn--small btn--ghost" type="button" data-run="/api/v1/szi/06.json">Run</button></li>
+        <li><code>/api/v1/levels.json</code><p>Levels 0–20 with phase and typical use.</p><button class="btn btn--small btn--ghost" type="button" data-run="/api/v1/levels.json">Run</button></li>
+        <li><code>/api/v1/capacities.json</code><p>Aware, capable, knowledgeable, natural.</p><button class="btn btn--small btn--ghost" type="button" data-run="/api/v1/capacities.json">Run</button></li>
+        <li><code>/api/v1/templates.json</code><p>Template index with types and domains.</p><button class="btn btn--small btn--ghost" type="button" data-run="/api/v1/templates.json">Run</button></li>
+        <li><code>/api/v1/skills.min.json</code><p>Every skill, compact (about 3 MB, 1 MB compressed).</p><button class="btn btn--small btn--ghost" type="button" data-run="/api/v1/skills.min.json">Run</button></li>
+      </ul>
+    </div>
+    <div class="term" style="position:sticky;top:5.5rem">
+      <div class="term-bar"><span class="dot"></span><span class="grow" id="console-title">Choose an endpoint</span><span id="console-meta"></span></div>
+      <pre id="console" style="max-height:34rem"><span class="k-dim">Responses appear here. Long responses are trimmed for display.</span></pre>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="webmcp-title">
+  <div class="wrap split split--wide-left">
+    <div>
+      <h2 id="webmcp-title">WebMCP tools on every page.</h2>
+      <p>When a browser exposes <code>document.modelContext</code>, skillzeb registers these tools. They read the same static files as the API, so results match. The last one opens the explorer so the person sees what the agent found.</p>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>Tool</th><th>What it does</th><th>Reads only</th></tr></thead>
+          <tbody id="tool-rows"></tbody>
+        </table>
+      </div>
+      <div class="note">
+        <p>WebMCP is an early Chrome feature. To try it, run Chrome with <code>chrome://flags/#enable-webmcp-testing</code> turned on and use the Model Context Tool Inspector extension, or join the WebMCP origin trial for your own site. Everything else on this page works in any browser.</p>
+      </div>
+    </div>
+    <div>
+      <h3 style="font-size:1.3rem">How a page registers a tool</h3>
+<pre class="code">const mc = document.modelContext;
+if (mc) {
+  await mc.registerTool({
+    name: 'search_skills',
+    description: 'Search the skillzeb universal skill set…',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        query: { type: 'string' },
+        domain: { type: 'string' },
+        capacity: { type: 'string', enum: ['A','C','K','N'] },
+        limit: { type: 'integer', maximum: 100 }
+      }
+    },
+    annotations: { readOnlyHint: true },
+    async execute(input) {
+      const data = await skillzeb.load();
+      return JSON.stringify(skillzeb.search(data, input));
+    }
+  });
+}</pre>
+      <p class="muted" style="font-size:.93rem">The same functions are on <code>window.skillzeb</code> for scripts and in-page agents: <code>load()</code>, <code>search()</code>, <code>skillToSkillMd()</code>, <code>validateSkillMd()</code>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band band--tint" aria-labelledby="ids-title">
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="ids-title">Identifiers, and which one to cite.</h2>
+      <p>Cite the SZI. It is unique, permanent and the same everywhere — in the API, on-chain and in SKILL.md metadata.</p>
+    </div>
+    <dl class="defs">
+      <dt>SZI</dt><dd>A UUID per skill, for example <code>0688e6bf-6f96-471d-8d48-7c530bbf22ab</code>. Called <code>sdi</code> in the source data.</dd>
+      <dt>Code</dt><dd>Six digits naming the skill itself. The same skill at different capacities shares a code — useful for finding the next step.</dd>
+      <dt>URI</dt><dd>Fourteen digits that encode domain, code, level and capacity. Readable, but not guaranteed unique.</dd>
+      <dt>On-chain asset name</dt><dd>The hex of the SZI without hyphens: the asset name used for the skill on Cardano.</dd>
+      <dt>Template ID</dt><dd>A BLAKE2b-256 hash of a template's JSON definition (the SZT).</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="brief-title" id="brief">
+  <div class="wrap split">
+    <div>
+      <h2 id="brief-title">Brief your agent.</h2>
+      <p class="lede">Paste this into a system prompt, a project instruction or an agent's memory. It is enough to search the set, cite skills correctly and describe the agent's own capabilities in the same terms.</p>
+      <div class="btn-row" style="margin-top:1.5rem">
+        <button class="btn" type="button" data-copy="#brief-text" data-copied="Briefing copied">Copy the briefing</button>
+        <a class="btn btn--ghost" href="/llms.txt">Or point it at llms.txt</a>
+      </div>
+    </div>
+<pre class="code" id="brief-text" style="white-space:pre-wrap">You can use the skillzeb universal skill set (https://www.skillzeb.io): a CC0 list of about {{ site.data.skillzeb.labels.skills }} skills that people, learning communities and AI agents share.
+
+Data (static JSON, no key):
+- Catalogue: https://www.skillzeb.io/api/v1/index.json
+- All skills: https://www.skillzeb.io/api/v1/skills.min.json (rows[] columns are named in fields[]; domain and source are indexes into domains[] and sources[])
+- One domain: https://www.skillzeb.io/api/v1/domains/{slug}.json
+- One skill: https://www.skillzeb.io/api/v1/szi/{first two characters of the SZI}.json
+
+Rules:
+1. Cite every skill by SZI and name, e.g. "0688e6bf-6f96-471d-8d48-7c530bbf22ab Abseil in easy to intermediate canyons (level 14, capable)".
+2. Never invent an SZI. If nothing fits, say so and offer the closest matches.
+3. Levels: 0 universal; 1–4 introduction to learning; 5–10 consolidation (school years 7–12); 11–20 focused (11 Certificate I, 15 diploma, 17 bachelor degree, 20 doctorate).
+4. Capacities: A aware, C capable (can demonstrate), K knowledgeable (can explain and teach), N natural (fluent with little effort).
+5. When you describe your own capabilities, use skillzeb skills and say what evidence supports each one.</pre>
+  </div>
+</section>
